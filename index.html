@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Tap Frenzy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div class="hud" id="hud" aria-hidden="true">
+    <div class="timer-track">
+      <div class="timer-fill" id="timerFill"></div>
+    </div>
+    <div class="hud-row">
+      <div class="hud-score">
+        <span class="hud-label">SCORE</span>
+        <span class="hud-value" id="scoreVal">0</span>
+      </div>
+      <div class="hud-combo" id="comboDisplay"></div>
+      <div class="hud-hits">
+        <span class="hud-label">HITS</span>
+        <span class="hud-value" id="hitsVal">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="screen" id="startScreen">
+    <div class="screen-inner">
+      <span class="screen-eyebrow">REACTION GAME</span>
+      <h1 class="screen-title">TAP<br><em>FRENZY</em></h1>
+      <p class="screen-body">Hit every target before it vanishes.<br>Chain hits to multiply your score.</p>
+      <button class="primary-btn" id="startBtn">START GAME</button>
+      <p class="screen-note">30 seconds on the clock</p>
+    </div>
+  </div>
+
+  <div class="screen hidden" id="gameOverScreen">
+    <div class="screen-inner">
+      <span class="screen-eyebrow">ROUND COMPLETE</span>
+      <h2 class="screen-title go-score" id="finalScore">0</h2>
+      <div class="stats-grid" id="statsGrid"></div>
+      <button class="primary-btn" id="replayBtn">PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
